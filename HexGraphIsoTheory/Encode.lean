@@ -6,8 +6,8 @@ Authors: Kim Morrison
 
 module
 
-public import HexGraphIsoMathlib.Basic
-public import HexPermGroupMathlib.Perm
+public import HexGraphIsoTheory.Basic
+public import HexPermGroupTheory.Perm
 
 public section
 

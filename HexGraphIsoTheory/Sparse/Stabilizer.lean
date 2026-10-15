@@ -5,7 +5,7 @@ Authors: Kim Morrison
 -/
 module
 
-public import HexGraphIsoMathlib.Sparse.AutGroup
+public import HexGraphIsoTheory.Sparse.AutGroup
 public import Mathlib.GroupTheory.GroupAction.Quotient
 import all HexGraphIso.Generated
 import all HexGraphIso.Orbit

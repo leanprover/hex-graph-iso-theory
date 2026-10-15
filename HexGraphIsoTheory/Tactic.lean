@@ -6,9 +6,9 @@ Authors: Kim Morrison
 
 module
 
-public import HexGraphIsoMathlib.TacticSupport
+public import HexGraphIsoTheory.TacticSupport
 public import HexGraphIso.Tactic
-public meta import HexGraphIsoMathlib.TacticSupport
+public meta import HexGraphIsoTheory.TacticSupport
 public meta import HexGraphIso.Tactic
 public meta import Lean
 
@@ -42,7 +42,7 @@ types through the explicit empty isomorphism. The two logical limits
 of `graph_iso` mean the same thing here as on executable goals.
 -/
 
-namespace HexGraphIsoMathlib.Tactic
+namespace HexGraphIsoTheory.Tactic
 
 open Lean Elab Meta
 open Hex.GraphIso Hex.GraphIso.Mathlib
@@ -347,4 +347,4 @@ meta def proveShape (cfg : Hex.GraphIso.Tactic.Config) (target : Expr)
     | none => return none
     | some shape => return some (← proveShape cfg target shape)
 
-end HexGraphIsoMathlib.Tactic
+end HexGraphIsoTheory.Tactic

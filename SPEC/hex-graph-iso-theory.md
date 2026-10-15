@@ -1,12 +1,12 @@
-# hex-graph-iso-mathlib (`SimpleGraph`, `graph_iso`, and `graph_aut`)
+# hex-graph-iso-theory (`SimpleGraph`, `graph_iso`, and `graph_aut`)
 
-`hex-graph-iso-mathlib` relates the executable coloured graphs from
+`hex-graph-iso-theory` relates the executable coloured graphs from
 [hex-graph-iso](../../HexGraphIso/SPEC/hex-graph-iso.md) to Mathlib's `SimpleGraph`. It provides
 Mathlib-facing isomorphism theorems and extends the same `graph_iso` syntax to
 closed `SimpleGraph` terms. It depends on Mathlib and `hex-graph-iso`.
 
 The first release owns the small amount of general `SimpleGraph` conversion
-it needs. There is no dependency on an unspecified `hex-graph-mathlib`
+it needs. There is no dependency on an unspecified `hex-graph-theory`
 library. If several graph algorithms later need the same correspondence, that
 code may be extracted without changing the surface in this SPEC.
 
@@ -183,7 +183,7 @@ an executable-looking name. The compiled algorithm remains the one in
 
 ## Supported tactic goals
 
-Importing the Mathlib library extends the existing `graph_iso` syntax rather
+Importing the theory library extends the existing `graph_iso` syntax rather
 than adding a second tactic name. It supports these positive goal shapes:
 
 ```lean
@@ -444,9 +444,9 @@ They include:
 - positive and negative coloured cases at `n = 10`;
 - an optional manual negative CFI diagnostic with separately recorded limits.
 
-Representative example files under `bench/HexGraphIsoMathlib/ProofProbe`
+Representative example files under `bench/HexGraphIsoTheory/ProofProbe`
 exercise positive and negative Mathlib graph replay. CI builds them through
-`HexGraphIsoMathlibProofProbe` on every PR. These examples and the ordinary
+`HexGraphIsoTheoryProofProbe` on every PR. These examples and the ordinary
 library/conformance tests establish correctness; this proof surface has no
 paired timing decision, timing ladder, absolute build-time gate, profile or
 headline-report requirement. The computational owner's LeanBench obligations
@@ -454,7 +454,7 @@ remain separate.
 
 ## Sparse correspondence
 
-`HexGraphIsoMathlib.Sparse.Encode` supplies
+`HexGraphIsoTheory.Sparse.Encode` supplies
 `Hex.GraphIso.Mathlib.Sparse.encode`, `encode_adj`, `encode_color`,
 `toDense_encode`, `isoOfIsIso`, `isIso_of_iso`, and `encode_iso_iff`.
 The executable encoding filters the finite vertex enumeration into sorted
@@ -860,7 +860,7 @@ invariants support transport of every unpruned leaf and its code chain.
 including order zero. The proved production equality supplies correspondence
 of the optimized public canonicalizer.
 
-`HexGraphIsoMathlib.Sparse.Canonical` proves `iso_iff_canon_eq` for arbitrary
+`HexGraphIsoTheory.Sparse.Canonical` proves `iso_iff_canon_eq` for arbitrary
 finite enumerations, `canon_encode_eq` for changes of enumeration, `isIso_iff`
 and `findIso_eq_none_iff` for the complete executable decision, and
 `isoOfFindIso` for its actual transporter. The sparse automorphism bridge proves

@@ -6,10 +6,10 @@ Authors: Kim Morrison
 
 module
 
-public import HexGraphIsoMathlib.Automorphism
-public import HexGraphIsoMathlib.TacticSupport
+public import HexGraphIsoTheory.Automorphism
+public import HexGraphIsoTheory.TacticSupport
 public import HexGraphIso.Kernel.CheckKey
-public import HexPermGroupMathlib.Kernel
+public import HexPermGroupTheory.Kernel
 
 public section
 

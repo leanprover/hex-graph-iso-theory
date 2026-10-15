@@ -5,11 +5,11 @@ Authors: Kim Morrison
 -/
 module
 
-import all HexGraphIsoMathlib.TacticTests
-meta import all HexGraphIsoMathlib.TacticTests
+import all HexGraphIsoTheory.TacticTests
+meta import all HexGraphIsoTheory.TacticTests
 
 open Hex.GraphIso.Mathlib
-open HexGraphIsoMathlib.TacticTests
+open HexGraphIsoTheory.TacticTests
 
 -- Choosing the sparse encoding explicitly selects native sparse search and
 -- literal replay. The correspondence transports its checked verdict back.

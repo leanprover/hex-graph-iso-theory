@@ -1,4 +1,4 @@
-# hex-graph-iso-mathlib
+# hex-graph-iso-theory
 
 Part of [`hex`](https://github.com/kim-em/hex-dev), a computer algebra
 library for Lean 4. The aim is fast executable code, fully verified, built
@@ -15,13 +15,13 @@ goals.
 
 ```toml
 [[require]]
-name = "hex-graph-iso-mathlib"
-git = "https://github.com/leanprover/hex-graph-iso-mathlib.git"
+name = "hex-graph-iso-theory"
+git = "https://github.com/leanprover/hex-graph-iso-theory.git"
 rev = "main"
 ```
 
 ```lean
-import HexGraphIsoMathlib
+import HexGraphIsoTheory
 
 open SimpleGraph
 
@@ -110,7 +110,7 @@ theorem colored_iso_iff_canon_eq (eV : V ≃ Fin n) (eW : W ≃ Fin n) :
 
 Use [`hex-graph-iso`](https://github.com/leanprover/hex-graph-iso) alone for
 Mathlib-free computation. See the
-[SPEC](SPEC/hex-graph-iso-mathlib.md) for the encoding contract, tactic
+[SPEC](SPEC/hex-graph-iso-theory.md) for the encoding contract, tactic
 registration, and failure semantics.
 The [manual](https://kim-em.github.io/hex-dev/HexGraphIso___-coloured-graph-canonical-labelling/The-Mathlib-correspondence/)
 includes a sparse-search recipe whose definitions and conclusions use

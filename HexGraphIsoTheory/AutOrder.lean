@@ -6,7 +6,7 @@ Authors: Kim Morrison
 
 module
 
-public import HexGraphIsoMathlib.AutOrbits
+public import HexGraphIsoTheory.AutOrbits
 public import HexGraphIso.AutIndiv
 public import Mathlib.Data.Fintype.EquivFin
 import all HexGraphIso.Autos

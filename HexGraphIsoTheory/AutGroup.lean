@@ -6,7 +6,7 @@ Authors: Kim Morrison
 
 module
 
-public import HexGraphIsoMathlib.Encode
+public import HexGraphIsoTheory.Encode
 public import Mathlib.GroupTheory.GroupAction.Quotient
 public import Mathlib.Data.Fintype.Perm
 import all HexGraphIso.Generated

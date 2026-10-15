@@ -5,9 +5,9 @@ Authors: Kim Morrison
 -/
 module
 
-public import HexGraphIsoMathlib.Sparse.Stabilizer
+public import HexGraphIsoTheory.Sparse.Stabilizer
 public import HexGraphIso.Nauty.Sparse.OrderStep
-import all HexGraphIsoMathlib.Sparse.Stabilizer
+import all HexGraphIsoTheory.Sparse.Stabilizer
 import all HexGraphIso.Nauty.Sparse.MaxFirstContext
 import all HexGraphIso.Nauty.Sparse.MaxFirstEntry
 import all HexGraphIso.Nauty.Sparse.MaxFirstResume

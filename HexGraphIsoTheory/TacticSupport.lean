@@ -6,7 +6,7 @@ Authors: Kim Morrison
 
 module
 
-public import HexGraphIsoMathlib.Encode
+public import HexGraphIsoTheory.Encode
 
 public section
 

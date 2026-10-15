@@ -6,10 +6,10 @@ Authors: Kim Morrison
 
 module
 
-public import HexGraphIsoMathlib
+public import HexGraphIsoTheory
 public import HexGraphIso.Families
 public import Mathlib.Data.Fintype.Powerset
-public meta import HexGraphIsoMathlib
+public meta import HexGraphIsoTheory
 public meta import Mathlib.Data.Fintype.Powerset
 
 /-!
@@ -20,7 +20,7 @@ empty-graph goal shapes, graphs built through `SimpleGraph.fromRel`, and
 the diagnostics on unprovable goals and exhausted limits.
 -/
 
-namespace HexGraphIsoMathlib.TacticTests
+namespace HexGraphIsoTheory.TacticTests
 
 open Hex.GraphIso.Mathlib SimpleGraph
 
@@ -263,7 +263,7 @@ example : Subgroup.closure ({badPetersenGen} : Set (Equiv.Perm (Fin 10))) =
     Hex.GraphIso.Aut.equivGroup petersenExec := by
   graph_aut
 
-end HexGraphIsoMathlib.TacticTests
+end HexGraphIsoTheory.TacticTests
 
 /-! # Automorphism proof dependencies -/
 
@@ -303,6 +303,6 @@ end HexGraphIsoMathlib.TacticTests
 #guard_msgs in
 #print axioms Hex.GraphIso.Aut.closure_eq_equivGroup
 
-/-- info: 'HexGraphIsoMathlib.TacticTests.gp11_generators' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+/-- info: 'HexGraphIsoTheory.TacticTests.gp11_generators' depends on axioms: [propext, Classical.choice, Quot.sound] -/
 #guard_msgs in
-#print axioms HexGraphIsoMathlib.TacticTests.gp11_generators
+#print axioms HexGraphIsoTheory.TacticTests.gp11_generators

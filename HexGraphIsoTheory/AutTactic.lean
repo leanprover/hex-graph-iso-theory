@@ -6,11 +6,11 @@ Authors: Kim Morrison
 
 module
 
-public import HexGraphIsoMathlib.AutCertificate
-public import HexPermGroupMathlib.Tactic
-public meta import HexGraphIsoMathlib.AutCertificate
-public meta import HexGraphIsoMathlib.Tactic
-public meta import HexPermGroupMathlib.Tactic
+public import HexGraphIsoTheory.AutCertificate
+public import HexPermGroupTheory.Tactic
+public meta import HexGraphIsoTheory.AutCertificate
+public meta import HexGraphIsoTheory.Tactic
+public meta import HexPermGroupTheory.Tactic
 public meta import Lean
 
 public section
@@ -23,7 +23,7 @@ Compiled code searches for graph and permutation-group certificates; kernel
 evaluation checks both before the cardinality sandwich is applied.
 -/
 
-namespace HexGraphIsoMathlib.AutTactic
+namespace HexGraphIsoTheory.AutTactic
 
 open Lean Elab Meta Lean.Elab.Tactic
 open Hex Hex.GraphIso Hex.GraphIso.Mathlib
@@ -293,10 +293,10 @@ private meta def parseGoal (target : Expr) : MetaM Parsed := do
   if let some H ← Hex.PermGroup.Mathlib.Tactic.coeSortArg? cardTy then
     if let some G ← equivGroupGraph? H then
       return ⟨.execCard G, N⟩
-  if let some (G, H) ← HexGraphIsoMathlib.Tactic.matchColoredIso? cardTy then
+  if let some (G, H) ← HexGraphIsoTheory.Tactic.matchColoredIso? cardTy then
     unless ← isDefEq G H do unsupported
     return ⟨.coloredCard G, N⟩
-  if let some (G, H) ← HexGraphIsoMathlib.Tactic.matchIsoType? cardTy then
+  if let some (G, H) ← HexGraphIsoTheory.Tactic.matchIsoType? cardTy then
     unless ← isDefEq G H do unsupported
     return ⟨.graphCard G, N⟩
   unsupported
@@ -318,14 +318,14 @@ private meta def prepare : GoalInput → MetaM Prepared
   | .execCard G => do
       return ⟨G, ← executableSize G, .direct, none⟩
   | .coloredCard G => do
-      let side ← HexGraphIsoMathlib.Tactic.mkSide true G
-      let (enc, _) ← HexGraphIsoMathlib.Tactic.encodeSide true G side
+      let side ← HexGraphIsoTheory.Tactic.mkSide true G
+      let (enc, _) ← HexGraphIsoTheory.Tactic.encodeSide true G side
       return ⟨enc, side.card, .colored side.equiv G, none⟩
   | .graphCard G => do
-      let side ← HexGraphIsoMathlib.Tactic.mkSide false G
+      let side ← HexGraphIsoTheory.Tactic.mkSide false G
       if side.card = 0 then
         throwError "graph_aut: automorphisms of an empty vertex type are not yet supported"
-      let (enc, hpos) ← HexGraphIsoMathlib.Tactic.encodeSide false G side
+      let (enc, hpos) ← HexGraphIsoTheory.Tactic.encodeSide false G side
       return ⟨enc, side.card, .graph side.equiv G hpos.get!, none⟩
 
 private meta def run (cfg : Config) : TacticM Unit := withMainContext do
@@ -416,4 +416,4 @@ syntax (name := graphAut) "graph_aut" optConfig : tactic
     setEnv env
     throw ex
 
-end HexGraphIsoMathlib.AutTactic
+end HexGraphIsoTheory.AutTactic

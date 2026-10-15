@@ -6,10 +6,10 @@ Authors: Kim Morrison
 
 module
 
-public import HexGraphIsoMathlib.AutOrder
-import all HexGraphIsoMathlib.Encode
-import all HexGraphIsoMathlib.Basic
-import all HexGraphIsoMathlib.AutGroup
+public import HexGraphIsoTheory.AutOrder
+import all HexGraphIsoTheory.Encode
+import all HexGraphIsoTheory.Basic
+import all HexGraphIsoTheory.AutGroup
 import all HexGraphIso.Generated
 
 public section

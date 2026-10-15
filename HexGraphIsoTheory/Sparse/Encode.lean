@@ -5,7 +5,7 @@ Authors: Kim Morrison
 -/
 module
 
-public import HexGraphIsoMathlib.Encode
+public import HexGraphIsoTheory.Encode
 public import HexGraphIso.Sparse.Iso
 
 public section

@@ -6,7 +6,7 @@ Authors: Kim Morrison
 
 module
 
-public import HexGraphIsoMathlib.AutGroup
+public import HexGraphIsoTheory.AutGroup
 public import Mathlib.Data.List.FinRange
 public import Mathlib.SetTheory.Cardinal.Finite
 import HexGraphIso.AutGroup

@@ -5,14 +5,14 @@ Authors: Kim Morrison
 -/
 module
 
-public import HexGraphIsoMathlib.Sparse.AutGroup
-public import HexGraphIsoMathlib.Sparse.Order
-public import HexGraphIsoMathlib.Sparse.Encode
-public import HexGraphIsoMathlib.Automorphism
-import all HexGraphIsoMathlib.Sparse.Encode
-import all HexGraphIsoMathlib.Encode
-import all HexGraphIsoMathlib.Basic
-import all HexGraphIsoMathlib.Sparse.AutGroup
+public import HexGraphIsoTheory.Sparse.AutGroup
+public import HexGraphIsoTheory.Sparse.Order
+public import HexGraphIsoTheory.Sparse.Encode
+public import HexGraphIsoTheory.Automorphism
+import all HexGraphIsoTheory.Sparse.Encode
+import all HexGraphIsoTheory.Encode
+import all HexGraphIsoTheory.Basic
+import all HexGraphIsoTheory.Sparse.AutGroup
 import all HexGraphIso.Sparse.Autos
 import all HexGraphIso.Generated
 
