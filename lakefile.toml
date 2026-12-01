@@ -9,18 +9,18 @@ leanOptions = [
 [[require]]
 name = "HexPermGroup"
 git = "https://github.com/leanprover/hex-perm-group.git"
-rev = "v0.10.0"
+rev = "v0.11.0"
 options = { hexPermGroupNative = "false" }
 
 [[require]]
 name = "HexPermGroupTheory"
 git = "https://github.com/leanprover/hex-perm-group-theory.git"
-rev = "v0.10.0"
+rev = "v0.11.0"
 
 [[require]]
 name = "HexGraphIso"
 git = "https://github.com/leanprover/hex-graph-iso.git"
-rev = "v0.10.0"
+rev = "v0.11.0"
 
 [[require]]
 name = "mathlib"
